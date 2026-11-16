@@ -176,7 +176,6 @@ def render(state, repository, previous=None, *, archives=()):
             "<details><summary>Final board</summary>\n",
             board(previous, repository),
             "\n</details>",
-            f'<p align="center"><a href="https://github.com/{repository}/tree/main/game/archive">Game archive</a></p>',
         ]
     return '<div align="center">\n\n' + "\n\n".join(lines) + "\n\n</div>"
 

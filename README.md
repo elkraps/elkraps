@@ -110,8 +110,6 @@
 
 </details>
 
-<p align="center"><a href="https://github.com/elkraps/elkraps/tree/main/game/archive">Game archive</a></p>
-
 </div>
 <!-- BATTLESHIP:END -->
 
