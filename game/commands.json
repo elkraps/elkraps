@@ -246,7 +246,7 @@
   },
   "50": {
     "message": "Shot E5: miss.\n\nGame: game-000002\nShots: 2\nShips remaining: 6.\n\nThe board in the README has been updated.",
-    "delivered": false,
+    "delivered": true,
     "processed_at": "2026-12-08T09:04:10Z"
   }
 }
