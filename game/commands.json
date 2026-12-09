@@ -256,7 +256,7 @@
   },
   "52": {
     "message": "Shot C3: hit.\n\nGame: game-000002\nShots: 4\nShips remaining: 6.\n\nThe board in the README has been updated.",
-    "delivered": false,
+    "delivered": true,
     "processed_at": "2026-12-09T07:07:23Z"
   }
 }
